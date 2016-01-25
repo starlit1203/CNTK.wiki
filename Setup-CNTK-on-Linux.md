@@ -328,7 +328,7 @@ cd ~/Repos/cntk/Examples/Other/Simple2d/Data
 ```
 First try the example:
 ```
-cntk configFile=../Config/Simple.config
+cntk configFile=../Config/Simple.cntk
 ``` 
 if the sample runs, i.e. if there are no error messages you will get very excessive output related first to reading configuration and then to actual network training. If after that you will run the command above again, CNTK will report that the model already trained. To do the training again remove existing models by using:
 ```
@@ -339,7 +339,7 @@ rm ../Output/Models/*
 Like you have seen above Simple2d example produces quite extensive output. Among this output there is information about what processor is used for Network Builder.
 If you perform the following set of commands:
 ```
-cntk configFile=../Config/Simple.config &> out
+cntk configFile=../Config/Simple.cntk &> out
 cat out | grep Builder
 ```
 you should get the following output
@@ -354,7 +354,7 @@ The last string is the informative one for our purposes. It tells us that CNTK w
 
 If you build CNTK for GPU usage, try using GPU by executing the following commands:
 ```
-cntk configFile=../Config/Simple.config deviceId=auto &> out
+cntk configFile=../Config/Simple.cntk deviceId=auto &> out
 cat out | grep Builder
 ```
 Expected output in this case is:
