@@ -1,5 +1,4 @@
 ## CNTK Setup（日本語訳）
--------------------------------
 
 あなたは、CNTKのすべてのソースコードを参照でき、マシン上でビルドすることができます。
 一方で、我々は、サンプルデータとサンプルモデルを含むCNTKの実行可能ファイルを定期的に提供します。
@@ -8,7 +7,7 @@
 
 自分のマシンに最新のコンパイル済みのバイナリをダウンロードしたい場合は、以下の記事を参照してください：
 
-* [[CNTK Binary Download and Configuration]]
+* [[CNTK Binary Download and Configuration]]（バイナリ版CNTKのダウンロードと構成）
 
 #### Installation of the CNTK codebase
 
