@@ -12,5 +12,6 @@ CNTK（Computational Network Toolkit）は、Microsoft Researchによって作�
 
 一般的なcomputational networksの解説や、core algorithmsについては、以下を参照してください：
 ["An Introduction to Computational Networks and the Computational Network Toolkit"](http://research.microsoft.com/apps/pubs/?id=226641)
+
 これらのソースファイルはCNTK repositoryに含まれています：
 CNTK repository in the folder [Documentation/CNTK-TechReport/lyx](https://github.com/Microsoft/CNTK/tree/master/Documentation/CNTK-TechReport/lyx).
