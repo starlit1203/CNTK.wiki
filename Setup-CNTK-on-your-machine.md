@@ -1,11 +1,12 @@
-## CNTK Setup
+## CNTK Setup（日本語訳）
 -------------------------------
 
-You can install the complete source code of CNTK and build the binaries on your machine, but we also provide regular binary drops of the CNTK executables, including sample data and sample models. 
+あなたは、CNTKのすべてのソースコードを参照でき、マシン上でビルドすることができます。
+一方で、我々は、サンプルデータとサンプルモデルを含むCNTKの実行可能ファイルを定期的に提供します。
 
 #### Binary Installation of CNTK
 
-If you just want to download the latest precompiled binaries to your machine, follow the instructions here:
+自分のマシンに最新のコンパイル済みのバイナリをダウンロードしたい場合は、以下の記事を参照してください：
 
 * [[CNTK Binary Download and Configuration]]
 
