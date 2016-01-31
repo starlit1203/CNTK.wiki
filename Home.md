@@ -6,9 +6,9 @@ CNTK（Computational Network Toolkit）は、Microsoft Researchによって作�
 
 
 以下のページは、CNTKの利用を始めるための解説です：
-* [[CNTKのセットアップ]]
-* [[実行例]]
-* [[CNTKの使い方の概要]]
+* [[Setup CNTK on your machine]]（CNTKのセットアップ）
+* [[Examples]]（実行例）
+* [[CNTK usage overview]]（CNTKの使い方の概要）
 
 一般的なcomputational networksの解説や、core algorithmsについては、以下を参照してください：
 ["An Introduction to Computational Networks and the Computational Network Toolkit"](http://research.microsoft.com/apps/pubs/?id=226641)
