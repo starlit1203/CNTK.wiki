@@ -1,31 +1,30 @@
-The Computational Network Toolkit (CNTK) supports both Windows and Linux 64bit platforms.
+CNTKはWindows/Linux(64bit)環境をサポートします。
 
-We only build release versions after milestones. We encourage users to enlist the 
-source code to get most updated features and bug fixes, and to contribute back to the 
-toolkit community.
+我々は、重要な更新があったリリースバージョンのみビルドします。
+ユーザーには、より多くの機能を追加し、バグをなくすために、ツールキットのコミュニティに貢献するために開発に参加してほしいと思っています。
 
-#### Windows Version
-Compiled with Microsoft Visual Studio 2013, ACML 5.3.1, and gpu versions with CUDA 7.0. 
+#### Windows版
+以下の環境でコンパイルされています：
 
-##### For GPU machine: 
+Microsoft Visual Studio 2013, ACML 5.3.1, and gpu versions with CUDA 7.0. 
 
-1. Download and unzip from the [release page](../releases) to the folder where you want to install CNTK.
-2. If Visual C++ Redistributable for Visual Studio 2013 is not installed on your computer, 
-install it from http://www.microsoft.com/en-us/download/details.aspx?id=40784.
-3. For the GPU built version, ensure the latest NVIDIA driver is installed for your 
-CUDA-enabled GPU.
-4. You do not need to install the CUDA SDK, though it would be fine if you do so 
-now or in the future.
-5. Install Microsoft MS-MPI SDK and runtime from 
+##### GPU(CUDA)を利用できる場合: 
+
+1. [release page](../releases)からダウンロードし、インストールしたいフォルダへ解凍して下さい。
+2. Visual C++ 再頒布パッケージ for Visual Studio 2013がインストールされていない場合は、次のページからインストールしてください：
+http://www.microsoft.com/en-us/download/details.aspx?id=40784.
+3. GPUについては、CUDAが利用できるGPUに対して最新のNVIDIAのドライバーをインストールしてください。
+4. _ビルド版を利用する場合においてはCUDA SDKをインストールする必要がありません。_**（翻訳のレビュー求む）**
+5. Microsoft MS-MPI SDKをインストールして下さい。runtimeはこちら：
 https://msdn.microsoft.com/en-us/library/bb524831(v=vs.85).aspx
-6. Set the environment variable ACML_FMA=0
+6. 環境変数にACML_FMA=0をセットしてください。
 
-##### For CPU-only machine
+##### CPUのみで利用する場合：
 
-1. Download and unzip from the [release page](../releases)
-2. Set the environment variable ACML_FMA=0
+1. [release page](../releases)からダウンロードし、インストールしたいフォルダへ解凍して下さい。
+2. 環境変数にACML_FMA=0をセットしてください。
 
-You are ready to run CNTK (cntk.exe) 
+以上で、CMTK(cntk.exe)を実行する準備ができました。
 
 
 ### Linux Version:
