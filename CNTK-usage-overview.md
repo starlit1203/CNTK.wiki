@@ -4,8 +4,9 @@ CNTKを使うには、実行ファイルをダウンロードするか、ソー�
 * **Evaluate** - テストデータを利用して学習モデルをテストする。
 * **Deploy** - 課題解決のために学習モデルを利用し、新たに得られたデータを分類する。
 
-A brief overview for each of these tasks is given below and pointers to a more detailed description are provided.
-In addition there other tasks that CNTK supports such as **edit** existing models and **write** node outputs to a file. A description of these is provided in the Advanced Topics section on the [[Top-level commands]] page.
+以下にそれぞれの簡単な概要と、詳細な説明へのリンクを記述します。
+加えて、その他に実行できること、たとえば既存モデルの編集や、ノードの出力の書き出しなどについても記述します。
+これらの記述は、[[Top-level commands]]のAdvanced Topics sectionに記述されています。
 
 ## Training a model using CNTK
 
