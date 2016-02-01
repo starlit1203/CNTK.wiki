@@ -1,4 +1,4 @@
-# CNTK（日本語訳）
+# CNTK（非公式日本語訳）
 
 CNTK（Computational Network Toolkit）は、Microsoft Researchによって作成されたdeep-learningの統合ツールキットです。
 このwikiでは、CNTKのsetupや、使い方、設定方法、そしてあなた独自のnetworkを定義する方法を述べます。
