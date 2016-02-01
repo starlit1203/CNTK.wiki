@@ -1,8 +1,8 @@
-To use CNTK you need to either download the executable binaries or download the source code and compile it on your machine ([details](Setup CNTK on your machine)).
-There are three main tasks (or actions) that are supported by CNTK:
-* **Train** - Define a network and train it to produce a trained model using training data
-* **Evaluate** - Test a trained model to assess its performance using test data
-* **Deploy** - Use a trained model, e.g. in your own solution, to classify new instances
+CNTKを使うには、実行ファイルをダウンロードするか、ソースコードをダウンロードしてビルドする必要があります（[詳細](Setup CNTK on your machine)）。
+そして、CNTKによって主に以下の3つのことを行います：
+* **Train** - ネットワークを定義し、学習データを利用してモデルに学習させる。
+* **Evaluate** - テストデータを利用して学習モデルをテストする。
+* **Deploy** - 課題解決のために学習モデルを利用し、新たに得られたデータを分類する。
 
 A brief overview for each of these tasks is given below and pointers to a more detailed description are provided.
 In addition there other tasks that CNTK supports such as **edit** existing models and **write** node outputs to a file. A description of these is provided in the Advanced Topics section on the [[Top-level commands]] page.
