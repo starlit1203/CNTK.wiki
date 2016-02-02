@@ -28,7 +28,9 @@ CNTKを用いたモデルに学習させるには、CNTK実行時にconfiguratio
         reader = [...]
     ]
 
-The above code snippet defines a command called `TIMIT_TrainNDL` with `action = "train"`. Other supported actions are for example `test` or `write`. The `deviceId` parameter specifies whether to use CPU or GPU. When set to `auto` CNTK picks the best available device. Set it to `-1` to use the CPU or to a value >=0 to use a specific GPU. The `modelPath` defines where to store the intermediate and final trained models. In this example it uses the `ModelDir` variable defined at the beginning of the configuration file.
+このコードは`TIMIT_TrainNDL`というコマンドを`action = "train"`と定義しています。 
+actionとしてサポートされているものとしては、ほかには`test`や`write`などがあります。
+The `deviceId` parameter specifies whether to use CPU or GPU. When set to `auto` CNTK picks the best available device. Set it to `-1` to use the CPU or to a value >=0 to use a specific GPU. The `modelPath` defines where to store the intermediate and final trained models. In this example it uses the `ModelDir` variable defined at the beginning of the configuration file.
 
 The three main configuration blocks for training define the network itself and the parameters for the training algorithm and the data reader. 
 * Network builder - here you define the topology and the details of the network such as the size and number of layers and the type of nodes. You can use the [[Simple Network Builder]] or the [NDL Network Builder](Network Definition Language (NDL)). Please refer to the corresponding wiki pages for details.
