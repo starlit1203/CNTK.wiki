@@ -10,8 +10,10 @@ CNTKを使うには、実行ファイルをダウンロードするか、ソー�
 
 ## Training a model using CNTK
 
-To train a model using CNTK you need to provide a configuration file as the first argument when calling the CNTK executable `cntk configFile=yourExp.config` (see also [examples](Simple2d example) for a detailed walk through) 
-The following snippet provides an overview of the contents of a configuration file.
+CNTKを用いたモデルに学習させるには、CNTK実行時にconfiguration fileを1番目の引数として指定する必要があります。
+次のように呼び出すことになるでしょう：`cntk configFile=yourExp.config` （詳細について、こちらも参考にしてください：[examples](Simple2d example)）
+
+次のコードはconfiguration fileの概要を示します：
 
     ModelDir = "../Models"
     command = "TIMIT_TrainNDL"
