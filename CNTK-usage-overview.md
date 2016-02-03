@@ -30,7 +30,11 @@ CNTKを用いたモデルに学習させるには、CNTK実行時にconfiguratio
 
 このコードは`TIMIT_TrainNDL`というコマンドを`action = "train"`と定義しています。 
 actionとしてサポートされているものとしては、ほかには`test`や`write`などがあります。
-The `deviceId` parameter specifies whether to use CPU or GPU. When set to `auto` CNTK picks the best available device. Set it to `-1` to use the CPU or to a value >=0 to use a specific GPU. The `modelPath` defines where to store the intermediate and final trained models. In this example it uses the `ModelDir` variable defined at the beginning of the configuration file.
+`deviceId`は、CPUを利用するか、あるいは、GPUを利用するかを指定します。
+`auto`を指定すると、利用可能な最適なデバイスを自動的に選択します。
+`-1`を指定すると、CPUを利用します。0以上の値を指定すると特定のGPUを利用します。
+`modelPath`は、モデルの中間データと最終データを保存する場所を指定します。
+この例では、configuration fileの最初に定義した`ModelDir`という変数を利用しています。
 
 The three main configuration blocks for training define the network itself and the parameters for the training algorithm and the data reader. 
 * Network builder - here you define the topology and the details of the network such as the size and number of layers and the type of nodes. You can use the [[Simple Network Builder]] or the [NDL Network Builder](Network Definition Language (NDL)). Please refer to the corresponding wiki pages for details.
