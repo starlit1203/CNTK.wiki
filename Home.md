@@ -16,4 +16,4 @@ CNTK（Computational Network Toolkit）は、Microsoft Researchによって作�
 これらのソースファイルはCNTK repositoryに含まれています：
 CNTK repository in the folder [Documentation/CNTK-TechReport/lyx](https://github.com/Microsoft/CNTK/tree/master/Documentation/CNTK-TechReport/lyx).
 
-機能とユーザーのガイドラインに関する最新情報については、wikiを参照してください。pdfは、あまり頻繁に改版されない予定です。
+**機能とユーザーのガイドラインに関する最新情報については、wikiを参照してください。pdfは、あまり頻繁に改版されない予定です。**
