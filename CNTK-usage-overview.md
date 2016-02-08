@@ -36,9 +36,13 @@ actionとしてサポートされているものとしては、ほかには`test
 `modelPath`は、モデルの中間データと最終データを保存する場所を指定します。
 この例では、configuration fileの最初に定義した`ModelDir`という変数を利用しています。
 
-The three main configuration blocks for training define the network itself and the parameters for the training algorithm and the data reader. 
-* Network builder - here you define the topology and the details of the network such as the size and number of layers and the type of nodes. You can use the [[Simple Network Builder]] or the [NDL Network Builder](Network Definition Language (NDL)). Please refer to the corresponding wiki pages for details.
-* SGD - this block lets you parameterize the training algorithm (stochastic gradient descent). Options include using momentum, adaptive learning rate, adaptive minibatch size or parallel training. See [[SGD block]] for more details.
+次の主たる3つの設定項目は、networkそのものと、学習アルゴリズムのパラメータと、データの読み込みに関しての指定を行います：
+* Network builder - ここでは、レイヤー数やノードの種類等、ネットワークのトポロジーと詳細を指定します。
+ここでは、[[Simple Network Builder]]、あるいは[NDL Network Builder](Network Definition Language (NDL))が利用できます。
+詳細は、wikiの該当ページを参照してください。
+* SGD - ここでは、学習アルゴリズム（stochastic gradient descent、確率的勾配降下法）のパラメータを指定します。
+オプションとして、momentumを利用の可否、adaptive learning rate、adaptive minibatch size、学習の並列化の可否が指定できます.
+詳細は、[[SGD block]]を参照してください。
 * reader - the reader block defines which reader to use and where the corresponding input files are. CNTK provides several data readers for different formats and tasks (see [[Reader block]]).
 
 Finally, the line `command = "TIMIT_TrainNDL"` specifies which of the defined tasks to execute. To execute several tasks consecutively, e.g. training and evaluation, simply add more tasks to the command separated by a colon.
