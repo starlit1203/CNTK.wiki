@@ -43,9 +43,12 @@ actionとしてサポートされているものとしては、ほかには`test
 * SGD - ここでは、学習アルゴリズム（stochastic gradient descent、確率的勾配降下法）のパラメータを指定します。
 オプションとして、momentumを利用の可否、adaptive learning rate、adaptive minibatch size、学習の並列化の可否が指定できます.
 詳細は、[[SGD block]]を参照してください。
-* reader - the reader block defines which reader to use and where the corresponding input files are. CNTK provides several data readers for different formats and tasks (see [[Reader block]]).
+* reader - ここでは、どのreaderをどのファイルに適用するかを指定します。
+CNTKは異なるフォーマットやtaskのために、いくつかのdata readerを提供しています。
+詳細は、[[Reader block]]を参照してください。
 
-Finally, the line `command = "TIMIT_TrainNDL"` specifies which of the defined tasks to execute. To execute several tasks consecutively, e.g. training and evaluation, simply add more tasks to the command separated by a colon.
+最後に、定義されたtaskを実行するために、`command = "TIMIT_TrainNDL"`と書きます。
+連続してトレーニングや評価などの複数のタスクを実行するには、コロンで区切りコマンドを追加します。
 
 ## Evaluating a trained model
 
