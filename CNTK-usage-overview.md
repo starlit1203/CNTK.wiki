@@ -11,7 +11,7 @@ CNTKを使うには、実行ファイルをダウンロードするか、ソー�
 ## Training a model using CNTK
 
 CNTKを用いたモデルに学習させるには、CNTK実行時にconfiguration fileを1番目の引数として指定する必要があります。
-次のように呼び出すことになるでしょう：`cntk configFile=yourExp.config` （詳細について、こちらも参考にしてください：[Examples](Simple2d example)）
+次のように呼び出すことになるでしょう：`cntk configFile=yourExp.config` （詳細について、こちらも参考にしてください：[[Examples]](Simple2d example)）
 
 次のコードはconfiguration fileの概要を示します：
 
