@@ -12,7 +12,7 @@ Philly (https://philly)上の例を動かす方法は、Philly portal wiki上で
 
 |Folder                   | Domain                                           | Network types   |
 |:------------------------|:-------------------------------------------------|:----------------|
-|[Other/Simple2d](https://github.com/Microsoft/CNTK/blob/master/Examples/Other/Simple2d/README.md) | Synthetic 2d data | FF (CPU and GPU)
-|[Speech/AN4](https://github.com/Microsoft/CNTK/blob/master/Examples/Speech/AN4/README.md) | Speech data (CMU AN4) | FF and LSTM
-|[Image/MNIST](https://github.com/Microsoft/CNTK/blob/master/Examples/Image/MNIST/README.md) | Image data (MNIST handwritten digit recognition) | CNN 
-|[Text/PennTreebank](https://github.com/Microsoft/CNTK/blob/master/Examples/Text/PennTreebank/README.md) | Text data (penn treebank) | RNN
+|[Other/Simple2d](https://github.com/starlit1203/CNTK/blob/master/Examples/Other/Simple2d/README.md) | Synthetic 2d data | FF (CPU and GPU)
+|[Speech/AN4](https://github.com/starlit1203/CNTK/blob/master/Examples/Speech/AN4/README.md) | Speech data (CMU AN4) | FF and LSTM
+|[Image/MNIST](https://github.com/starlit1203/CNTK/blob/master/Examples/Image/MNIST/README.md) | Image data (MNIST handwritten digit recognition) | CNN 
+|[Text/PennTreebank](https://github.com/starlit1203/CNTK/blob/master/Examples/Text/PennTreebank/README.md) | Text data (penn treebank) | RNN
