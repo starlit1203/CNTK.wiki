@@ -3,12 +3,12 @@
 そして、FF、CNN、RNN、そしてLSTMの4つの異なるnetworkをカバーしています。
 それぞれのカテゴリーの更なる例は'Miscellaneous'フォルダにあります。
 
-Each folder contains a Readme file that explains how to run the example on Windows and Linux. 
-How to run the examples on Philly (https://philly) is explained in the Philly portal wiki 
-(Philly is an internal GPU cluster for Microsoft production runs).
+それぞれのフォルダにはReadmeファイルがあり、Windows、またはLinux上でフォルダ内の例を動かす方法を説明しています。
+Philly (https://philly)上の例を動かす方法は、Philly portal wiki上で説明されています。
+（Phillyは、Microsoftの製品を走らせるための内部GPUクラスタです。_（訳者注：社内システム？）_）
 
-The examples shown in the table below provide a good introduction to CNTK.
-Please refer to the Readme file in the corresponding repository folder for further details (you can use the links in the table below to get to the corresponding Readme).
+以下の表に示す例は、CNTKの良い導入となるでしょう。
+詳細は、対応するrepositoryフォルダのReadmeを参照してください（表のリンクが利用できます）。
 
 |Folder                   | Domain                                           | Network types   |
 |:------------------------|:-------------------------------------------------|:----------------|
